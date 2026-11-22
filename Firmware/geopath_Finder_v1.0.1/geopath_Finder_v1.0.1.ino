@@ -2,6 +2,8 @@
 #include <SPI.h>
 #include <HardwareSerial.h>
 #include <TinyGPSPlus.h>
+
+
 TinyGPSPlus gps;
 HardwareSerial GPS_Serial(1);
 
@@ -22,15 +24,15 @@ HardwareSerial GPS_Serial(1);
 const uint32_t GPS_BAUD = 9600;
 #define GPS_I2C_ADDRESS 0x42
 
+
+
 void setup() {
-  // put your setup code here, to run once:
   Serial.begin(11520);
   Wire.begin();
   SPI.begin();
-  GPS_Serial.begin(GPS_BAUD, SERIAL_8N1, RXD0_PIN, TXD0_PIN);
+ 
 }
 
 void loop() {
   // put your main code here, to run repeatedly:
-
 }
