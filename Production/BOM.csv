@@ -1,6 +1,6 @@
-﻿BOMs,URL,TOTAL IN RUPEES,TOTAL IN DOLLARS
-PARTS-BOM,https://github.com/kurkuregamerz/GEOpath-Finder-/blob/main/Production/BOM-GRAND-TOTAL.csv," ₹  38,241.69 "," $ 412.61 "
-TOOLS-BOM,https://github.com/kurkuregamerz/GEOpath-Finder-/blob/main/Production/BOM-TOOLS.csv," ₹  11,773.00 "," $ 127.57 "
-,,,
-,,,
-Grand TOTAL,," ₹  50,014.69 "," $ 540.18 "
+﻿BOMs,URL,TOTAL IN DOLLARS
+PARTS-BOM,https://github.com/kurkuregamerz/GEOpath-Finder-/blob/main/Production/BOM-GRAND-TOTAL.csv," $ 412.61 "
+TOOLS-BOM,https://github.com/kurkuregamerz/GEOpath-Finder-/blob/main/Production/BOM-TOOLS.csv," $ 127.57 "
+,,
+,,
+Grand TOTAL,," $ 540.18 "
