@@ -29,7 +29,7 @@ It uses a ESP32-S3-WROOM-1 as its brain, NEO-M8N GPS module, ICM-20948 Compass m
 # BOM
 Checkout <a href="./Production/BOM-PARTS.csv">BOM-PARTS.csv</b></a> for all the parts and <a href="./Production/BOM-TOOLS.csv">BOM-Tools.csv</b></a> for all the Tools.<br>
 <a href="./Production/BOM.csv"><b>BOM.csv</b></a> contains the Grand Total of the project. 
-<br>! Prices in $\color{#ff3419}{\textsf{\textbf{I}}}$  $\color{#ffffff}{\textsf{\textbf{N}}}$ $\color{#006622}{\textsf{\textbf{R}}}$ $\textbf{(₹)}$ and $\color{#3b82f6}{\textsf{\textbf{U}}}$ $\color{#ff2626}{\textsf{\textbf{S}}}$ $\color{#ffffff}{\textsf{\textbf{D}}}$ $\textbf{(\$)}$.
+<br>! Prices in $\textbf{₹}$ $\color{#ff3419}{\textsf{\textbf{I}}}$  $\color{#ffffff}{\textsf{\textbf{N}}}$ $\color{#006622}{\textsf{\textbf{R}}}$ and $\textbf{\$}$ $\color{#3b82f6}{\textsf{\textbf{U}}}$ $\color{#ff2626}{\textsf{\textbf{S}}}$ $\color{#ffffff}{\textsf{\textbf{D}}}$ .
 <!DOCTYPE html>
 
 
